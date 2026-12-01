@@ -1,0 +1,24 @@
+{
+  "name": "gitlab-mfa-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright + TypeScript automation of GitLab login with authenticator-app MFA (TOTP)",
+  "scripts": {
+    "otp": "tsx scripts/print-otp.ts",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "@types/node": "^20.11.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.0",
+    "otplib": "12.0.1"
+  }
+}
