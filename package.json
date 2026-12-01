@@ -4,7 +4,6 @@
   "private": true,
   "description": "Playwright + TypeScript automation of GitLab login with authenticator-app MFA (TOTP)",
   "scripts": {
-    "otp": "tsx scripts/print-otp.ts",
     "test": "playwright test",
     "test:headed": "playwright test --headed",
     "test:debug": "playwright test --debug",
