@@ -1,15 +1,24 @@
-# Secrets
+# Dependencies
+node_modules/
+
+# Environment / secrets
 .env
 .env.*
 !.env.example
 
-# Authentication/session state
+# Authentication / session state
 .auth/
 *.auth.json
 storageState.json
 
-# Test output
-node_modules/
+# Playwright output
 playwright-report/
 test-results/
 blob-report/
+
+# Logs
+*.log
+
+# OS / editor files
+.DS_Store
+Thumbs.db

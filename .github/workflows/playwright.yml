@@ -1,7 +1,12 @@
 name: Playwright MFA Tests
 
+# Manual only: avoids login attempts on every push or external pull request
 on:
-  workflow_dispatch:      # run manually from the Actions tab
+  workflow_dispatch:
+
+# Least privilege: the workflow only needs to read the code
+permissions:
+  contents: read
 
 jobs:
   test:
@@ -26,6 +31,7 @@ jobs:
           GITLAB_PASSWORD: ${{ secrets.GITLAB_PASSWORD }}
           TOTP_SECRET: ${{ secrets.TOTP_SECRET }}
 
+      # Report only. Never upload .auth/ (session cookies) or .env.
       - uses: actions/upload-artifact@v4
         if: always()
         with:
