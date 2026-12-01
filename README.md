@@ -1,4 +1,4 @@
-# Playwright MFA Automation (TOTP) - GitLab
+# Playwright MFA Automation (TOTP)
 
 End-to-end automation of a login protected by **authenticator-app MFA**, built with
 **Playwright + TypeScript**. The test generates the same 6-digit code as an authenticator
